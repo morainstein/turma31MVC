@@ -7,20 +7,42 @@ namespace Composer\Autoload;
 class ComposerStaticInitfa26b2d388ac277d8e8094ed9f82f132
 {
     public static $files = array (
-        '25a7c8f9611ead3e08b6b1d0d410a800' => __DIR__ . '/../..' . '/routes.php',
+        'e39a8b23c42d4e1452234d762b03835a' => __DIR__ . '/..' . '/ramsey/uuid/src/functions.php',
+        'c94d450e6f18aa17c512b9cc030d6e98' => __DIR__ . '/../..' . '/functions.php',
     );
 
     public static $prefixLengthsPsr4 = array (
+        'R' =>
+        array (
+            'Ramsey\\Uuid\\' => 12,
+            'Ramsey\\Collection\\' => 18,
+        ),
         'M' =>
         array (
             'Morainstein\\Mvc\\' => 16,
         ),
+        'B' =>
+        array (
+            'Brick\\Math\\' => 11,
+        ),
     );
 
     public static $prefixDirsPsr4 = array (
+        'Ramsey\\Uuid\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/ramsey/uuid/src',
+        ),
+        'Ramsey\\Collection\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/ramsey/collection/src',
+        ),
         'Morainstein\\Mvc\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
+        ),
+        'Brick\\Math\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/brick/math/src',
         ),
     );
 

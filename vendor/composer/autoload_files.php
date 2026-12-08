@@ -6,5 +6,6 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    '25a7c8f9611ead3e08b6b1d0d410a800' => $baseDir . '/routes.php',
+    'e39a8b23c42d4e1452234d762b03835a' => $vendorDir . '/ramsey/uuid/src/functions.php',
+    'c94d450e6f18aa17c512b9cc030d6e98' => $baseDir . '/functions.php',
 );

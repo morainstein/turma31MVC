@@ -3,7 +3,13 @@
     "autoload": {
         "psr-4": {
             "Morainstein\\Mvc\\": "src/"
-        }
+        },
+        "files": [
+            "functions.php"
+        ]
+    },
+    "scripts": {
+        "migrate": "php migration.php"
     },
     "authors": [
         {
@@ -11,5 +17,7 @@
             "email": "nichroberto@gmail.com"
         }
     ],
-    "require": {}
+    "require": {
+        "ramsey/uuid": "^4.10"
+    }
 }
